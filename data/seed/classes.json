@@ -1,0 +1,299 @@
+[
+  {
+    "slug": "fighter",
+    "nameZh": "战士",
+    "nameEn": "Fighter",
+    "type": "starter",
+    "unlockCondition": "初始三选二可选",
+    "tierRating": "T0",
+    "description": "近战物理核心职业，高力量与耐久，开荒首选之一。",
+    "statModifiers": { "str": 2, "dex": 0, "con": 2, "int": -1, "wis": 0, "cha": 0 },
+    "skills": [
+      { "name": "猛击", "type": "active", "description": "造成高额近战伤害，受力量加成。" },
+      { "name": "战意", "type": "passive", "description": "生命值低于 50% 时获得伤害加成。" }
+    ],
+    "strengths": ["高爆发近战", "容错率高", "装备适配广"],
+    "weaknesses": ["缺乏远程手段", "对高机动 Boss 较吃力"],
+    "recommendedBuilds": ["近战爆发流", "屠夫+战士融合流"],
+    "counterBosses": ["guillotina"],
+    "weakToBosses": ["phantom-stalker"],
+    "fusionRules": "与 Hunter 融合保留近战技能池；与 Mage 融合可能屏蔽部分被动。"
+  },
+  {
+    "slug": "hunter",
+    "nameZh": "猎人",
+    "nameEn": "Hunter",
+    "type": "starter",
+    "unlockCondition": "初始三选二可选",
+    "tierRating": "T0",
+    "description": "远程输出职业，高敏捷与暴击，适合风筝战术。",
+    "statModifiers": { "str": 0, "dex": 2, "con": 0, "int": 0, "wis": 1, "cha": 0 },
+    "skills": [
+      { "name": "精准射击", "type": "active", "description": "远程攻击，高暴击率。" },
+      { "name": "陷阱", "type": "active", "description": "放置陷阱造成持续伤害。" }
+    ],
+    "strengths": ["安全输出距离", "暴击流上限高"],
+    "weaknesses": ["身板较脆", "依赖装备"],
+    "recommendedBuilds": ["猎人+工匠远程道具流"],
+    "counterBosses": ["brood-queen"],
+    "weakToBosses": ["iron-golem"],
+    "fusionRules": "与 Tinkerer 融合可解锁道具协同技能。"
+  },
+  {
+    "slug": "mage",
+    "nameZh": "法师",
+    "nameEn": "Mage",
+    "type": "starter",
+    "unlockCondition": "初始三选二可选",
+    "tierRating": "T1",
+    "description": "元素法术输出，范围伤害强，后期成长高。",
+    "statModifiers": { "str": -1, "dex": 0, "con": -1, "int": 3, "wis": 1, "cha": 0 },
+    "skills": [
+      { "name": "火球术", "type": "active", "description": "范围火焰伤害。" },
+      { "name": "奥术专注", "type": "passive", "description": "法术伤害随智力提升。" }
+    ],
+    "strengths": ["AOE 清场", "元素克制收益高"],
+    "weaknesses": ["前期脆弱", "法力/resource 管理"],
+    "recommendedBuilds": ["元素爆发流"],
+    "counterBosses": ["swarm-host"],
+    "weakToBosses": ["anti-magic-sentinel"],
+    "fusionRules": "与 Psychic 融合增强心灵/元素混合伤害。"
+  },
+  {
+    "slug": "tank",
+    "nameZh": "坦克",
+    "nameEn": "Tank",
+    "type": "starter",
+    "unlockCondition": "初始三选二可选",
+    "tierRating": "T0.5",
+    "description": "高护甲与嘲讽，团队保护核心。",
+    "statModifiers": { "str": 1, "dex": -1, "con": 3, "int": -1, "wis": 0, "cha": 0 },
+    "skills": [
+      { "name": "嘲讽", "type": "active", "description": "强制敌人攻击自身。" },
+      { "name": "铁壁", "type": "passive", "description": "大幅提升护甲值。" }
+    ],
+    "strengths": ["极难被秒", "保护后排"],
+    "weaknesses": ["输出偏低", "依赖治疗支持"],
+    "recommendedBuilds": ["双坦护卫流", "牧师+坦克万能辅助流"],
+    "counterBosses": ["berserker-king"],
+    "weakToBosses": ["corrosion-beast"],
+    "fusionRules": "与 Cleric 融合获得自愈能力。"
+  },
+  {
+    "slug": "collarless",
+    "nameZh": "无项圈",
+    "nameEn": "Collarless",
+    "type": "starter",
+    "unlockCondition": "特殊初始选项",
+    "tierRating": "T1",
+    "description": "无固定职业限制，属性均衡，融合潜力最大。",
+    "statModifiers": { "str": 0, "dex": 0, "con": 0, "int": 0, "wis": 0, "cha": 1 },
+    "skills": [
+      { "name": "适应", "type": "passive", "description": "更容易继承融合职业技能。" }
+    ],
+    "strengths": ["融合自由度最高", "BD 多样化"],
+    "weaknesses": ["前期无特色", "培养周期长"],
+    "recommendedBuilds": ["双职业融合模板", "三职业终极融合"],
+    "counterBosses": [],
+    "weakToBosses": [],
+    "fusionRules": "最佳融合载体，冲突屏蔽概率最低。"
+  },
+  {
+    "slug": "cleric",
+    "nameZh": "牧师",
+    "nameEn": "Cleric",
+    "type": "unlockable",
+    "unlockCondition": "Act1 教堂区域完成捐献任务",
+    "unlockNpc": "Father Whiskers",
+    "unlockArea": "Sanctuary",
+    "tierRating": "T0.5",
+    "description": "治疗与增益核心，万能辅助流基石。",
+    "statModifiers": { "str": 0, "dex": 0, "con": 1, "int": 0, "wis": 3, "cha": 1 },
+    "skills": [
+      { "name": "治疗术", "type": "active", "description": "恢复单体生命。" },
+      { "name": "祝福", "type": "active", "description": "团队属性增益。" }
+    ],
+    "strengths": ["续航极强", "团队价值高"],
+    "weaknesses": ["单体输出弱"],
+    "recommendedBuilds": ["牧师万能辅助流"],
+    "counterBosses": [" attrition-lord"],
+    "weakToBosses": ["silence-wraith"],
+    "fusionRules": "与 Tank 融合形成自愈坦克。"
+  },
+  {
+    "slug": "thief",
+    "nameZh": "盗贼",
+    "nameEn": "Thief",
+    "type": "unlockable",
+    "unlockCondition": "Act1 地下通道偷窃任务成功",
+    "unlockNpc": "Shadow Paw",
+    "unlockArea": "Underbelly",
+    "tierRating": "T1",
+    "description": "高闪避与偷取，经济向玩法核心。",
+    "statModifiers": { "str": 0, "dex": 3, "con": -1, "int": 1, "wis": 0, "cha": 0 },
+    "skills": [
+      { "name": "背刺", "type": "active", "description": "从背后攻击造成巨额伤害。" },
+      { "name": "偷窃", "type": "active", "description": "战斗中获得额外道具。" }
+    ],
+    "strengths": ["经济优势", "爆发刺杀"],
+    "weaknesses": ["站位要求高", "AOE 弱"],
+    "recommendedBuilds": ["暴击刺杀流"],
+    "counterBosses": ["treasure-guardian"],
+    "weakToBosses": ["wide-angle-boss"],
+    "fusionRules": "与 Hunter 叠加暴击收益。"
+  },
+  {
+    "slug": "butcher",
+    "nameZh": "屠夫",
+    "nameEn": "Butcher",
+    "type": "unlockable",
+    "unlockCondition": "Act2 肉铺区域解锁",
+    "unlockNpc": "Cleaver Tom",
+    "unlockArea": "Meat District",
+    "tierRating": "T0",
+    "description": "流血与斩杀专家，近战爆发 T0。",
+    "statModifiers": { "str": 3, "dex": 0, "con": 1, "int": -1, "wis": 0, "cha": -1 },
+    "skills": [
+      { "name": "肢解", "type": "active", "description": "叠加流血效果。" },
+      { "name": "斩杀", "type": "active", "description": "低血量敌人即死概率。" }
+    ],
+    "strengths": ["流血体系", "Boss 斩杀"],
+    "weaknesses": ["怕控制", "依赖近身"],
+    "recommendedBuilds": ["屠夫+战士近战爆发流"],
+    "counterBosses": ["fatty-blob"],
+    "weakToBosses": ["knockback-titan"],
+    "fusionRules": "与 Fighter 融合为最强近战组合之一。"
+  },
+  {
+    "slug": "druid",
+    "nameZh": "德鲁伊",
+    "nameEn": "Druid",
+    "type": "unlockable",
+    "unlockCondition": "Act2 森林隐藏区域",
+    "unlockNpc": "Moss Elder",
+    "unlockArea": "Verdant Hollow",
+    "tierRating": "T1",
+    "description": "召唤与自然增益，持续作战强。",
+    "statModifiers": { "str": 0, "dex": 0, "con": 1, "int": 1, "wis": 2, "cha": 0 },
+    "skills": [
+      { "name": "藤蔓缠绕", "type": "active", "description": "控制敌人行动。" },
+      { "name": "自然之灵", "type": "passive", "description": "每回合恢复少量生命。" }
+    ],
+    "strengths": ["控制链", "持续回复"],
+    "weaknesses": ["爆发不足"],
+    "recommendedBuilds": ["控制消耗流"],
+    "counterBosses": ["fast-assassin"],
+    "weakToBosses": ["fire-elemental"],
+    "fusionRules": "与 Necromancer 冲突部分召唤技能。"
+  },
+  {
+    "slug": "psychic",
+    "nameZh": "灵媒",
+    "nameEn": "Psychic",
+    "type": "unlockable",
+    "unlockCondition": "Act2 悸动领域前置任务",
+    "unlockNpc": "Oracle Mew",
+    "unlockArea": "Throbbing Domain Gate",
+    "tierRating": "T0.5",
+    "description": "心灵伤害与预知，对高护甲敌人有效。",
+    "statModifiers": { "str": -1, "dex": 0, "con": 0, "int": 2, "wis": 2, "cha": 1 },
+    "skills": [
+      { "name": "心灵冲击", "type": "active", "description": "无视护甲的精神伤害。" },
+      { "name": "预知", "type": "passive", "description": "提高闪避与先手概率。" }
+    ],
+    "strengths": ["穿甲", "预判"],
+    "weaknesses": ["身板脆"],
+    "recommendedBuilds": ["灵媒+死灵召唤流"],
+    "counterBosses": ["iron-golem"],
+    "weakToBosses": ["psychic-nullifier"],
+    "fusionRules": "与 Necromancer 形成召唤+心灵混合流。"
+  },
+  {
+    "slug": "necromancer",
+    "nameZh": "死灵法师",
+    "nameEn": "Necromancer",
+    "type": "unlockable",
+    "unlockCondition": "Act3 墓地区域 Boss 后解锁",
+    "unlockNpc": "Bone Collector",
+    "unlockArea": "Graveyard Depths",
+    "tierRating": "T0.5",
+    "description": "召唤亡灵与尸体利用，后期 scaling 强。",
+    "statModifiers": { "str": -1, "dex": 0, "con": 0, "int": 2, "wis": 2, "cha": -1 },
+    "skills": [
+      { "name": "Raise Dead", "type": "active", "description": "复活阵亡单位作战。" },
+      { "name": " corpse explosion", "type": "active", "description": "引爆尸体造成 AOE。" }
+    ],
+    "strengths": ["人数优势", "越战越强"],
+    "weaknesses": ["前期弱", "怕 AOE 清场"],
+    "recommendedBuilds": ["灵媒+死灵召唤流"],
+    "counterBosses": ["solo-duelist"],
+    "weakToBosses": ["holy-purifier"],
+    "fusionRules": "与 Psychic 融合为顶级召唤 BD。"
+  },
+  {
+    "slug": "tinkerer",
+    "nameZh": "工匠",
+    "nameEn": "Tinkerer",
+    "type": "unlockable",
+    "unlockCondition": "Act2 工坊捐献 30 只猫",
+    "unlockNpc": "Gear Whiskers",
+    "unlockArea": "Workshop",
+    "tierRating": "T1",
+    "description": "道具与 Item Proxy 专家，套装流核心。",
+    "statModifiers": { "str": 0, "dex": 1, "con": 0, "int": 3, "wis": 0, "cha": 0 },
+    "skills": [
+      { "name": "Item Proxy", "type": "passive", "description": "减少套装激活所需件数。" },
+      { "name": "投掷炸弹", "type": "active", "description": "消耗道具造成范围伤害。" }
+    ],
+    "strengths": ["套装加速", "道具联动"],
+    "weaknesses": ["依赖装备收集"],
+    "recommendedBuilds": ["猎人+工匠远程道具流"],
+    "counterBosses": ["armor-stack-boss"],
+    "weakToBosses": ["disarm-trap"],
+    "fusionRules": "与 Hunter 形成远程道具流。"
+  },
+  {
+    "slug": "monk",
+    "nameZh": "武僧",
+    "nameEn": "Monk",
+    "type": "unlockable",
+    "unlockCondition": "Act3 修道院冥想挑战",
+    "unlockNpc": "Zen Master Tabby",
+    "unlockArea": "Monastery Peak",
+    "tierRating": "T1",
+    "description": "连击与闪避，无武器依赖。",
+    "statModifiers": { "str": 1, "dex": 2, "con": 1, "int": 0, "wis": 2, "cha": 0 },
+    "skills": [
+      { "name": "连环掌", "type": "active", "description": "多次攻击同一目标。" },
+      { "name": "轻功", "type": "passive", "description": "大幅提升闪避。" }
+    ],
+    "strengths": ["无装备依赖", "闪避 tank"],
+    "weaknesses": ["怕必中攻击"],
+    "recommendedBuilds": ["闪避流", "连击爆发流"],
+    "counterBosses": ["slow-tank"],
+    "weakToBosses": ["true-strike-knight"],
+    "fusionRules": "与 Thief 叠加闪避与暴击。"
+  },
+  {
+    "slug": "bard",
+    "nameZh": "吟游诗人",
+    "nameEn": "Bard",
+    "type": "unlockable",
+    "unlockCondition": "Act3 酒馆表演任务链",
+    "unlockNpc": "Melody Mew",
+    "unlockArea": "Tavern Quarter",
+    "tierRating": "T2",
+    "description": "团队 buff 与 debuff，辅助向。",
+    "statModifiers": { "str": -1, "dex": 1, "con": 0, "int": 0, "wis": 1, "cha": 3 },
+    "skills": [
+      { "name": "战歌", "type": "active", "description": "全队攻击提升。" },
+      { "name": "催眠曲", "type": "active", "description": "概率跳过敌人回合。" }
+    ],
+    "strengths": ["团队增益", "控制"],
+    "weaknesses": ["单体弱", "高难度 Boss 贡献有限"],
+    "recommendedBuilds": ["辅助支援流"],
+    "counterBosses": ["multi-add-fight"],
+    "weakToBosses": ["silence-immune-boss"],
+    "fusionRules": "与 Cleric 叠加团队 buff。"
+  }
+]

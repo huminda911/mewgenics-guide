@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "brood-queen",
+    "nameZh": "育母虫后",
+    "nameEn": "Brood Queen",
+    "area": "Hive Depths",
+    "act": 1,
+    "weaknesses": ["fire", "bleed"],
+    "recommendedClasses": ["hunter", "mage", "butcher"],
+    "cheeseStrategies": ["远程风筝保持最大距离", "携带燃烧瓶持续 DOT", "优先清理小怪防止孵化"],
+    "phases": [
+      { "name": "孵化阶段", "description": "每回合召唤幼虫，需 AOE 清理。" },
+      { "name": "狂暴阶段", "description": "低于 30% HP 攻速翻倍，建议留爆发技能。" }
+    ],
+    "drops": ["蜂后毒刺", "孵化囊", "稀有繁育道具"]
+  },
+  {
+    "slug": "guillotina",
+    "nameZh": "断头 Guillotina",
+    "nameEn": "Guillotina",
+    "area": "Execution Grounds",
+    "act": 1,
+    "weaknesses": ["stun", "high-armor"],
+    "recommendedClasses": ["tank", "fighter", "cleric"],
+    "cheeseStrategies": ["Tank 嘲讽 + Cleric 治疗无限续航", "携带眩晕道具打断斩首", "低练度可用药剂堆叠"],
+    "phases": [
+      { "name": "审判阶段", "description": "标记一名单位，下回合必斩。" },
+      { "name": "处刑阶段", "description": "全场 AO E 斩击，需护盾或减伤。" }
+    ],
+    "drops": ["断头刃", "处刑者护符", "传说护甲碎片"]
+  },
+  {
+    "slug": "iron-golem",
+    "nameZh": "钢铁魔像",
+    "nameEn": "Iron Golem",
+    "area": "Factory Core",
+    "act": 2,
+    "weaknesses": ["psychic", "lightning"],
+    "recommendedClasses": ["psychic", "mage", "tinkerer"],
+    "cheeseStrategies": ["灵媒心灵冲击无视护甲", "Item Proxy 快速激活穿透套装", "避免近战被反伤"],
+    "phases": [
+      { "name": "守卫模式", "description": "高护甲低伤害，消耗战。" },
+      { "name": "过载模式", "description": "护甲降低但攻击附带 AOE。" }
+    ],
+    "drops": ["魔像核心", "Proxy 组件", "电系武器"]
+  },
+  {
+    "slug": "throbbing-heart",
+    "nameZh": "悸动之心",
+    "nameEn": "Throbbing Heart",
+    "area": "Throbbing Domain",
+    "act": 2,
+    "isHidden": true,
+    "weaknesses": ["holy", "burst"],
+    "recommendedClasses": ["cleric", "butcher", "necromancer"],
+    "cheeseStrategies": ["需先完成隐藏区域解锁流程", "爆发窗口短，带满 buff 药", "死灵法师尸体爆炸清场"],
+    "phases": [
+      { "name": "脉动阶段", "description": "全场周期性真实伤害。" },
+      { "name": "心脏暴露", "description": "短暂 vulnerable，全力输出。" }
+    ],
+    "drops": ["悸动之血", "隐藏家具", "限定繁育猫基因"]
+  },
+  {
+    "slug": "final-cataclysm",
+    "nameZh": "终焉猫灾",
+    "nameEn": "Final Cataclysm",
+    "area": "Act3 Throne",
+    "act": 3,
+    "weaknesses": ["mixed-damage", "control"],
+    "recommendedClasses": ["butcher", "psychic", "cleric", "fighter"],
+    "cheeseStrategies": ["多阶段需配齐治疗与净化", "轮回高层难度指数上升，建议主属性 7 猫", "D6 小丑洗牌流高练度可尝试"],
+    "phases": [
+      { "name": "混沌序章", "description": "随机元素属性，需灵活配装。" },
+      { "name": "轮回镜像", "description": "复制玩家队伍，优先集火。" },
+      { "name": "终焉", "description": "全屏毁灭技能，需精确 timing 规避。" }
+    ],
+    "drops": ["轮回之冠", "终极套装部件", "多结局关键道具"]
+  }
+]

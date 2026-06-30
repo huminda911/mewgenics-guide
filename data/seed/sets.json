@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "demolition",
+    "nameZh": "爆破套装",
+    "nameEn": "Demolition Set",
+    "piecesRequired": 3,
+    "pieceEffects": {
+      "1": "爆炸伤害 +10%",
+      "2": "火焰抗性 +20%",
+      "3": "攻击有 15% 概率触发小范围爆炸"
+    },
+    "hiddenSynergy": "与 Rocket Launcher 联动时爆炸范围 +1 格"
+  },
+  {
+    "slug": "butcher-set",
+    "nameZh": "屠夫套装",
+    "nameEn": "Butcher Set",
+    "piecesRequired": 3,
+    "pieceEffects": {
+      "1": "流血伤害 +15%",
+      "2": "对流血目标 +10% 暴击",
+      "3": "斩杀阈值提升至 20% HP"
+    }
+  },
+  {
+    "slug": "necro-set",
+    "nameZh": "亡灵套装",
+    "nameEn": "Necro Set",
+    "piecesRequired": 3,
+    "pieceEffects": {
+      "1": "召唤物 +1 上限",
+      "2": "尸体爆炸伤害 +25%",
+      "3": "Raise Dead 冷却 -1 回合"
+    },
+    "hiddenSynergy": "与 Necromancer 职业同时装备时额外 +1 召唤物"
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "rocket-launcher",
+    "nameZh": "火箭发射器",
+    "nameEn": "Rocket Launcher",
+    "type": "weapon",
+    "rarity": "rare",
+    "setSlug": "demolition",
+    "description": "范围爆炸伤害，清场利器。",
+    "effects": ["AOE 火焰伤害", "弹药用尽需 reload"],
+    "dropLocation": "Act2 军械库",
+    "bossDrop": "iron-golem"
+  },
+  {
+    "slug": "smg",
+    "nameZh": "冲锋枪",
+    "nameEn": "SMG",
+    "type": "weapon",
+    "rarity": "uncommon",
+    "description": "高射速中等伤害，猎人优选。",
+    "effects": ["多段射击", "对轻甲敌人额外伤害"],
+    "dropLocation": "Act1 地下通道"
+  },
+  {
+    "slug": "rifle-22",
+    "nameZh": ".22 步枪",
+    "nameEn": ".22 Rifle",
+    "type": "weapon",
+    "rarity": "common",
+    "description": "开荒基础远程武器。",
+    "effects": ["稳定远程输出", "低弹药消耗"],
+    "dropLocation": "Act1 起始区域"
+  },
+  {
+    "slug": "butcher-cleaver",
+    "nameZh": "屠夫砍刀",
+    "nameEn": "Butcher Cleaver",
+    "type": "weapon",
+    "rarity": "rare",
+    "setSlug": "butcher-set",
+    "description": "叠加流血，屠夫职业专属 synerg y。",
+    "effects": ["攻击附加流血", "对流血目标暴击率提升"],
+    "dropLocation": "Act2 肉铺",
+    "bossDrop": "guillotina"
+  },
+  {
+    "slug": "proxy-device",
+    "nameZh": "Item Proxy 装置",
+    "nameEn": "Item Proxy",
+    "type": "trinket",
+    "rarity": "legendary",
+    "description": "工匠核心饰品，减少套装激活需求。",
+    "effects": ["套装需求 -1 件", "不可叠加"],
+    "dropLocation": "Act2 工坊任务奖励"
+  },
+  {
+    "slug": "d6-joker",
+    "nameZh": "D6 小丑骰",
+    "nameEn": "D6 Joker",
+    "type": "trinket",
+    "rarity": "legendary",
+    "description": "洗牌流核心， reroll 技能与属性。",
+    "effects": ["战斗后 reroll 一项属性", "无限洗牌 BD 核心"],
+    "dropLocation": "Act3 隐藏赌场"
+  },
+  {
+    "slug": "healing-salve",
+    "nameZh": "治疗药膏",
+    "nameEn": "Healing Salve",
+    "type": "consumable",
+    "rarity": "common",
+    "description": "基础治疗消耗品，可量产。",
+    "effects": ["恢复 30% HP", "可批量 craft"],
+    "dropLocation": "各区域通用"
+  },
+  {
+    "slug": "mutation-serum",
+    "nameZh": "突变血清",
+    "nameEn": "Mutation Serum",
+    "type": "breeding",
+    "rarity": "rare",
+    "description": "强制触发突变，繁育专用。",
+    "effects": ["提升突变概率 +40%", "可能产生恶性突变"],
+    "dropLocation": "Act2 炼金实验室"
+  },
+  {
+    "slug": "demolition-vest",
+    "nameZh": "爆破背心",
+    "nameEn": "Demolition Vest",
+    "type": "armor",
+    "rarity": "rare",
+    "setSlug": "demolition",
+    "description": "爆破套装部件，火焰抗性。",
+    "effects": ["+15% 火焰抗性", "爆炸伤害 +10%"],
+    "dropLocation": "Act2 军械库"
+  },
+  {
+    "slug": "lucky-charm",
+    "nameZh": "幸运护符",
+    "nameEn": "Lucky Charm",
+    "type": "trinket",
+    "rarity": "uncommon",
+    "description": "提升掉落与暴击。",
+    "effects": ["暴击率 +5%", "稀有掉落 +3%"],
+    "dropLocation": "Act1 宝箱"
+  }
+]

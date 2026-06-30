@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "statInheritance": {
+    "baseVariance": 0.15,
+    "parentWeight": 0.5,
+    "roomWeight": 0.1
+  },
+  "roomStats": {
+    "comfort": { "label": "舒适度", "effect": "影响健康与繁育成功率" },
+    "stimulation": { "label": "刺激度", "effect": "影响突变概率" },
+    "health": { "label": "健康度", "effect": "降低疾病传播" },
+    "mutation": { "label": "突变度", "effect": "直接提升突变率" },
+    "appeal": { "label": "吸引力", "effect": "影响 Tink 捐献收益" }
+  },
+  "inbreedingTiers": [
+    { "generation": 1, "statPenalty": 0.05, "defectChanceBonus": 0.1, "mutationBonus": 0.05 },
+    { "generation": 2, "statPenalty": 0.12, "defectChanceBonus": 0.25, "mutationBonus": 0.12 },
+    { "generation": 3, "statPenalty": 0.22, "defectChanceBonus": 0.45, "mutationBonus": 0.2 }
+  ],
+  "mutation": {
+    "baseChance": 0.08,
+    "stimulationMultiplier": 0.02,
+    "mutationRoomMultiplier": 0.03,
+    "maxStackGenerations": 5,
+    "benignChance": 0.6,
+    "malignantChance": 0.4
+  },
+  "diseaseInheritance": {
+    "baseChance": 0.2,
+    "healthRoomReduction": 0.05,
+    "isolationBlocks": true
+  },
+  "elderBreeding": {
+    "ageThreshold": 12,
+    "statDecayPerAge": 0.03
+  },
+  "maturation": {
+    "kittenCycles": 3,
+    "heatCooldownCycles": 2
+  }
+}

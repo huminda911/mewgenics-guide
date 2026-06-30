@@ -1,0 +1,48 @@
+@import "highlight.js/styles/github-dark.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 10% 6%;
+    --foreground: 60 9% 96%;
+    --card: 240 10% 9%;
+    --card-foreground: 60 9% 96%;
+    --popover: 240 10% 9%;
+    --popover-foreground: 60 9% 96%;
+    --primary: 142 76% 45%;
+    --primary-foreground: 144 100% 5%;
+    --secondary: 240 6% 16%;
+    --secondary-foreground: 60 9% 96%;
+    --muted: 240 6% 16%;
+    --muted-foreground: 240 5% 65%;
+    --accent: 280 65% 55%;
+    --accent-foreground: 60 9% 96%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 60 9% 96%;
+    --border: 240 6% 18%;
+    --input: 240 6% 18%;
+    --ring: 142 76% 45%;
+    --radius: 0.625rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.prose-mewgenics {
+  @apply prose prose-invert max-w-none prose-headings:text-foreground prose-a:text-primary prose-strong:text-foreground;
+}

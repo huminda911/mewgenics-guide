@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "polydactyl",
+    "nameZh": "多趾",
+    "nameEn": "Polydactyl",
+    "type": "congenital",
+    "negativeEffects": ["敏捷 -1", "部分武器无法装备"],
+    "positiveEffects": ["抓取类技能成功率 +20%", "隐藏互动选项增加"],
+    "inheritChance": 0.35,
+    "recommendedBuilds": ["Thief 偷窃流", "Monk 连击流"],
+    "description": "额外趾头导致的先天畸形，但提升操控精度。"
+  },
+  {
+    "slug": "heart-murmur",
+    "nameZh": "心脏杂音",
+    "nameEn": "Heart Murmur",
+    "type": "genetic",
+    "negativeEffects": ["最大 HP -15%", "剧烈运动时可能 skip 回合"],
+    "positiveEffects": ["濒死时攻击速度 +30%", "专属「搏命」被动"],
+    "inheritChance": 0.28,
+    "recommendedBuilds": ["Butcher 斩杀流", "缺陷特化繁育流"],
+    "description": "遗传性疾病，表面负面但战斗中有独特爆发窗口。"
+  },
+  {
+    "slug": "feline-leukemia",
+    "nameZh": "猫白血病",
+    "nameEn": "Feline Leukemia",
+    "type": "disease",
+    "negativeEffects": ["可传染同屋猫咪", "全属性 -1", "繁育成功率下降"],
+    "positiveEffects": ["对 undead 敌人 +25% 伤害", "与 Necromancer 技能协同"],
+    "inheritChance": 0.15,
+    "recommendedBuilds": ["Necromancer 特化", "隔离繁育后单次利用"],
+    "description": "严重疾病，需隔离治疗，但存在 niche 战斗用途。"
+  },
+  {
+    "slug": "heterochromia",
+    "nameZh": "异色瞳",
+    "nameEn": "Heterochromia",
+    "type": "congenital",
+    "negativeEffects": ["魅力判定 occasionally 失败"],
+    "positiveEffects": ["Psychic 技能伤害 +15%", "预知被动触发率提升"],
+    "inheritChance": 0.22,
+    "recommendedBuilds": ["Psychic 心灵流", "Collarless 融合载体"],
+    "description": "外观缺陷，灵媒职业绝佳搭配。"
+  },
+  {
+    "slug": "inbred-weakness",
+    "nameZh": "近亲衰弱",
+    "nameEn": "Inbred Weakness",
+    "type": "genetic",
+    "negativeEffects": ["全属性 -2（一代）", "缺陷遗传率 +25%"],
+    "positiveEffects": ["若配合突变血清可能触发稀有正向突变"],
+    "inheritChance": 0.5,
+    "recommendedBuilds": ["不建议刻意保留", "仅供研究近亲机制"],
+    "description": "近亲繁育惩罚产物，应通过 OUT 猫淘汰。"
+  },
+  {
+    "slug": "mega-coat",
+    "nameZh": "超长毛",
+    "nameEn": "Mega Coat",
+    "type": "congenital",
+    "negativeEffects": ["舒适度需求 +2", "夏季区域 debuff"],
+    "positiveEffects": ["寒冷区域全属性 +1", "护甲 +5%"],
+    "inheritChance": 0.18,
+    "recommendedBuilds": ["Tank 防御流", "Act3 冰原区域特化"],
+    "description": "毛发缺陷在特定区域转化为优势。"
+  }
+]
